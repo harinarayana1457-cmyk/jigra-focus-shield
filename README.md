@@ -1,6 +1,6 @@
 <div align="center">
 
-# ⚡ jigra — Focus Companion, YouTube Doom-Scroll Shield & Micro-Break Arcade
+# ⚡ Jigra — Focus Companion, YouTube Doom-Scroll Shield & Micro-Break Arcade
 ### Gamified Productivity Extension Built with Chrome Extension MV3, Isolated Shadow DOM & Procedural Web Audio
 
 [![Platform](https://img.shields.io/badge/Platform-Chrome%20Extension%20MV3-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://developer.chrome.com/docs/extensions/mv3/intro/)
